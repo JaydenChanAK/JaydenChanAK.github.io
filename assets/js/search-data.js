@@ -124,7 +124,7 @@ ninja.data = [{
               window.location.href = "/projects/artificial%20intelligence/regression_and_classification/";
             },},{id: "projects-sentiment-analysis-for-stock-market-trend-prediction",
           title: 'Sentiment Analysis for Stock Market Trend Prediction',
-          description: "Sentiment Pipeline Developer  Team research project testing whether tweet sentiment helps predict stock direction.  August 2026 - November 2026",
+          description: "Sentiment Pipeline Developer  Team research project testing whether social media sentiment helps predict stock direction and volatility.  August 2026 - December 2026",
           section: "Projects",handler: () => {
               window.location.href = "/projects/artificial%20intelligence/sentiment_analysis/";
             },},{id: "projects-brimstone-buddies",
