@@ -25,6 +25,34 @@ My Hot Vampire Date Is Trying To Kill Me! is a horror card game where a simple g
 - Scroll Wheel: Change camera view.
 - R: Reset to main menu.
 
+<div class="row justify-content-center mt-4">
+    <div class="col-12">
+        <div id="vamp-game" style="position: relative; width: 100%; aspect-ratio: 980 / 620; border-radius: 8px; overflow: hidden; background: #1a1a1a url('/assets/img/vamp/1.png') center / contain no-repeat;">
+            <button id="vamp-play" type="button" class="btn btn-primary"
+                    style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); white-space: nowrap; font-size: clamp(1rem, 3vw, 1.5rem); padding: 0.6em 1.6em; font-weight: bold; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.5);">
+                &#9654; Play in browser
+            </button>
+        </div>
+    </div>
+</div>
+<div class="caption">
+    Playable web demo. Use the arrows in the bottom-right corner of the game for fullscreen.
+</div>
+
+<script>
+  document.getElementById("vamp-play").addEventListener("click", function () {
+    var frame = document.createElement("iframe");
+    frame.src = "https://itch.io/embed-upload/17344423?color=1a1a1a&secret=XcW6pHLVSeSVh4vDgAd72NEs";
+    frame.title = "My Hot Vampire Date Is Trying To Kill Me! (playable demo)";
+    frame.allow = "autoplay; fullscreen *; gamepad";
+    frame.allowFullscreen = true;
+    frame.style.cssText = "position: absolute; inset: 0; width: 100%; height: 100%; border: 0;";
+    var box = document.getElementById("vamp-game");
+    box.style.background = "#1a1a1a";
+    box.replaceChildren(frame);
+  });
+</script>
+
 <div class="row d-flex justify-content-center mt-4 mb-5">
     <div class="col-auto">
         <a href="https://jedreg.itch.io/my-hot-vampire-date-is-trying-to-kill-me-web-demo?secret=XcW6pHLVSeSVh4vDgAd72NEs" 
